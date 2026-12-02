@@ -2,7 +2,7 @@
 
 ## Chat Archive
 
-Open an exported character chat in your browser, put saved photos back beside their messages, and download a copy you can reopen on your own device. Your files stay on your device while you work. [Explore Chat Archive](https://github.com/minx-chat/chat-archive)
+Open an exported character chat in your browser, put saved photos back beside their messages, and download a copy you can reopen on your own device. Your files stay on your device while you work. [Open Chat Archive](https://minx-chat.github.io/chat-archive/) · [Browse the source](https://github.com/minx-chat/chat-archive)
 
 We welcome reports about export formats that Chat Archive could read better. A small fictional example helps us reproduce the problem while keeping your real conversations private. [File an issue](https://github.com/minx-chat/chat-archive/issues)
 
